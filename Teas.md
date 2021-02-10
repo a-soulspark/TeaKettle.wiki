@@ -14,7 +14,7 @@ Repeating the process gives you \Oolong Leaves, and finally \Black Tea Leaves, w
 ###
 The mod also adds 2 Herbal Teas, which are caffeine-free:
 * Bamboo Tea grants 10s of \Resistance I when drunk.
-* Rose Tea grants 1 minute of \\Zen when drunk.
+* Rose Tea grants 1 minute of \\Zen.
 ###
 Bamboo Tea is made with \Bamboo Leaves, crafted with a \Bamboo and \Shears.
 Rose Tea is made with \Rose Petals, crafted with a \Rose Bush and \Shears.
