@@ -1,9 +1,9 @@
 Welcome to the Tea Kettle Mod wiki!
 This wiki should tell you all about making tea with this mod.
 
-* Kettles and Cups
+* [Kettles and Cups](https://github.com/a-soulspark/Kettle/wiki/Kettles-and-Cups)
 * Tea Bushes
-* Teas
+* [Teas](https://github.com/a-soulspark/Kettle/wiki/Teas)
 * Caffeine and Zen Effects
 
 For extra help, be sure to check the mod's recipes and help pages in [JEI](https://www.curseforge.com/minecraft/mc-mods/jei)
