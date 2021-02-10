@@ -1,8 +1,8 @@
 Welcome to the Tea Kettle Mod wiki!
 This wiki should tell you all about making tea with this mod.
 
-* Getting Started with Tea Kettle
 * Kettles and Cups
+* Tea Bushes
 * Teas
 * Caffeine and Zen Effects
 
