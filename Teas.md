@@ -1,5 +1,7 @@
 Currently, there are 6 different types of tea you can make. Each give their own benefits, but the general idea is the same: put the ingredient in a cup and fill it up with hot water. For more information, visit [Kettles and Cups](https://github.com/a-soulspark/Kettle/wiki/Kettles-and-Cups).
 
+[[/teas_screenshot.png|Teas]]
+
 The mod adds 4 True Teas, which grant varying amounts of [Caffeine](https://github.com/a-soulspark/Kettle/wiki/Caffeine-and-Zen):
 * [[/green_tea.png|Green Tea]]Green Tea grants 8s of [[/regeneration.png|Regeneration]]Regeneration I and 45s of [[/caffeine.png|Caffeine]]Caffeine when drunk.
 * [[/white_tea.png|White Tea]]White Tea is the same as Green Tea but with far less [[/caffeine.png|Caffeine]]Caffeine.
