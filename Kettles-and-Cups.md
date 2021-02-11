@@ -16,6 +16,6 @@ Once the ingredient is in, just pour some water from a Kettle to finish your tea
 
 [[/cup_screenshot.png|Cup Screenshot]]
 
-For all the ingredients that can be used to make tea, check [Teas](https://github.com/a-soulspark/Kettle/wiki/Teas)
+For all the ingredients that can be used to make tea, check [Teas](https://github.com/a-soulspark/Kettle/wiki/Teas).
 
 > The Cup can be picked up by right-clicking it with an empty hand.
