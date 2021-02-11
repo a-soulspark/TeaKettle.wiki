@@ -2,7 +2,7 @@ There are two main items used in the preparation of tea.
 
 ## [[/kettle.png]] Kettle
 The Kettle must be used to heat water up. It can be filled up with bottles, or with water in your world.
-To boil to water, you must place the Kettle on a [[/magma_block.png|Magma Block]]Magma Block or any [[/furnace_front_on.png|Furnace]][[/smoker_front_on.png|Smoker]][[/blast_furnace_front_on.png|Blast Furnace]]Furnace that is currently burning.
+To boil to water, you must place the Kettle on a [[/magma_block.png|Magma Block]] Magma Block or any [[/furnace_front_on.png|Furnace]][[/smoker_front_on.png|Smoker]][[/blast_furnace_front_on.png|Blast Furnace]] Furnace that is currently burning.
 
 [[/kettle_screenshot.png|Kettle screenshot]]
 Once a substantial amount of steam is coming out, and a bubbly sound is heard, it's ready!

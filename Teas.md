@@ -1,23 +1,23 @@
-Currently there are 6 different types of tea you can make. Each give their own benefits, but the general idea is the same: put the ingredient in a cup and fill it up with hot water. For more information, visit [Kettles and Cups](https://github.com/a-soulspark/Kettle/wiki/Kettles-and-Cups).
+Currently, there are 6 different types of tea you can make. Each give their own benefits, but the general idea is the same: put the ingredient in a cup and fill it up with hot water. For more information, visit [Kettles and Cups](https://github.com/a-soulspark/Kettle/wiki/Kettles-and-Cups).
 
 The mod adds 4 True Teas, which grant varying amounts of [Caffeine](https://github.com/a-soulspark/Kettle/wiki/Caffeine-and-Zen):
-* [[/green_tea.png|Green Tea]]Green Tea grants 8s of \Regeneration I and 45s of [[/caffeine.png|Caffeine]]Caffeine when drunk.
+* [[/green_tea.png|Green Tea]]Green Tea grants 8s of [[/regeneration.png|Regeneration]]Regeneration I and 45s of [[/caffeine.png|Caffeine]]Caffeine when drunk.
 * [[/white_tea.png|White Tea]]White Tea is the same as Green Tea but with far less [[/caffeine.png|Caffeine]]Caffeine.
-* [[/oolong_tea.png|Oolong Tea]]Oolong Tea grants 20s of \Absorption I and 90s of [[/caffeine.png|Caffeine]]Caffeine.
-* [[/black_tea.png|Black Tea]]Black Tea grants 15s of \Speed I and 4 minutes of [[/caffeine.png|Caffeine]]Caffeine!
+* [[/oolong_tea.png|Oolong Tea]]Oolong Tea grants 20s of [[/absorption.png|Absorption]]Absorption I and 90s of [[/caffeine.png|Caffeine]]Caffeine.
+* [[/black_tea.png|Black Tea]]Black Tea grants 15s of [[/speed.png|Speed]]Speed I and 4 minutes of [[/caffeine.png|Caffeine]]Caffeine!
 ###
-True Teas are all crafted from [[/tea_leaf.png|Tea Leaf]]Tea Leaves, which come from the Tea Bush.
+True Teas are all crafted from [[/tea_leaf.png|Tea Leaf]] Tea Leaves, which come from the Tea Bush.
 The raw leaves obtained from the bush make [[/green_tea.png|Green Tea]]Green Tea.
 
-Alternatively, you may put those on a Campfire for 20s, and they'll turn into [[/white_tea_leaf.png|White Tea Leaf]]White Leaves.
-Repeating the process gives you [[/oolong_tea_leaf.png|Oolong Tea Leaf]]Oolong Leaves, and finally [[/black_tea_leaf.png|Black Tea Leaf]]Black Tea Leaves, which make their respective tea flavors.
+Alternatively, you may put those on a [[/campfire.png|Campfire]] Campfire for 20s, and they'll turn into [[/white_tea_leaf.png|White Tea Leaf]] White Leaves.
+Repeating the process gives you [[/oolong_tea_leaf.png|Oolong Tea Leaf]] Oolong Leaves, and finally [[/black_tea_leaf.png|Black Tea Leaf]] Black Tea Leaves, which make their respective tea flavors.
 ###
 The mod also adds 2 Herbal Teas, which are caffeine-free:
-* [[/bamboo_tea.png|Bamboo Tea]]Bamboo Tea grants 10s of \Resistance I when drunk.
-* [[/rose_tea.png|Rose Tea]]Rose Tea grants 1 minute of [[/zen.png|Zen]][Zen](https://github.com/a-soulspark/Kettle/wiki/Caffeine-and-Zen):.
+* [[/bamboo_tea.png|Bamboo Tea]]Bamboo Tea grants 10s of [[/resistance.png|Resistance]]Resistance I when drunk.
+* [[/rose_tea.png|Rose Tea]]Rose Tea grants 1 minute of [[/zen.png|Zen]][Zen](https://github.com/a-soulspark/Kettle/wiki/Caffeine-and-Zen)
 ###
 
 not done
 
-Bamboo Tea is made with \Bamboo Leaves, crafted with a \Bamboo and \Shears.
-Rose Tea is made with \Rose Petals, crafted with a \Rose Bush and \Shears.
+Bamboo Tea is made with [[/bamboo_leaf.png|Bamboo Leaf]] Bamboo Leaves, crafted with a [[/bamboo.png|Bamboo]] Bamboo and [[/shears.png|Shears]] Shears.
+Rose Tea is made with [[/rose_petal.png|Rose Petal]] Rose Petals, crafted with a [[/rose_bush_top.png|Rose Bush]] Rose Bush and [[/shears.png|Shears]] Shears.
