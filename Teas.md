@@ -19,5 +19,5 @@ The mod also adds 2 Herbal Teas, which are caffeine-free:
 * [[/rose_tea.png|Rose Tea]]Rose Tea grants 1 minute of [[/zen.png|Zen]][Zen](https://github.com/a-soulspark/Kettle/wiki/Caffeine-and-Zen)
 ###
 
-Bamboo Tea is made with [[/bamboo_leaf.png|Bamboo Leaf]] Bamboo Leaves, crafted with a [[/bamboo.png|Bamboo]] Bamboo and [[/shears.png|Shears]] Shears.
+Bamboo Tea is made with [[/bamboo_leaf.png|Bamboo Leaf]] Bamboo Leaves, crafted with a [[/bamboo.png|Bamboo]] Bamboo and [[/shears.png|Shears]] Shears.<br>
 Rose Tea is made with [[/rose_petal.png|Rose Petal]] Rose Petals, crafted with a [[/rose_bush_top.png|Rose Bush]] Rose Bush and [[/shears.png|Shears]] Shears.
