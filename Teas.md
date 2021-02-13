@@ -5,7 +5,7 @@ Currently, there are 6 different types of tea you can make. Each give their own 
 The mod adds 4 True Teas, which grant varying amounts of [Caffeine](https://github.com/a-soulspark/TeaKettle/wiki/Caffeine-and-Zen):
 * [[/green_tea.png|Green Tea]]Green Tea grants 12s of [[/regeneration.png|Regeneration]]Regeneration I and 45s of [[/caffeine.png|Caffeine]]Caffeine when drunk.
 * [[/white_tea.png|White Tea]]White Tea is the same as Green Tea but with far less [[/caffeine.png|Caffeine]]Caffeine.
-* [[/oolong_tea.png|Oolong Tea]]Oolong Tea grants 20s of [[/absorption.png|Absorption]]Absorption I and 90s of [[/caffeine.png|Caffeine]]Caffeine.
+* [[/oolong_tea.png|Oolong Tea]]Oolong Tea grants 15s of [[/absorption.png|Absorption]]Absorption I and 90s of [[/caffeine.png|Caffeine]]Caffeine.
 * [[/black_tea.png|Black Tea]]Black Tea grants 15s of [[/speed.png|Speed]]Speed I and 4 minutes of [[/caffeine.png|Caffeine]]Caffeine!
 ###
 True Teas are all crafted from [[/tea_leaf.png|Tea Leaf]] Tea Leaves, which come from the Tea Bush.
