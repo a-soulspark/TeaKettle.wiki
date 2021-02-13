@@ -3,7 +3,7 @@ Currently, there are 6 different types of tea you can make. Each give their own 
 [[/teas_screenshot.png|Teas]]
 
 The mod adds 4 True Teas, which grant varying amounts of [Caffeine](https://github.com/a-soulspark/TeaKettle/wiki/Caffeine-and-Zen):
-* [[/green_tea.png|Green Tea]]Green Tea grants 8s of [[/regeneration.png|Regeneration]]Regeneration I and 45s of [[/caffeine.png|Caffeine]]Caffeine when drunk.
+* [[/green_tea.png|Green Tea]]Green Tea grants 12s of [[/regeneration.png|Regeneration]]Regeneration I and 45s of [[/caffeine.png|Caffeine]]Caffeine when drunk.
 * [[/white_tea.png|White Tea]]White Tea is the same as Green Tea but with far less [[/caffeine.png|Caffeine]]Caffeine.
 * [[/oolong_tea.png|Oolong Tea]]Oolong Tea grants 20s of [[/absorption.png|Absorption]]Absorption I and 90s of [[/caffeine.png|Caffeine]]Caffeine.
 * [[/black_tea.png|Black Tea]]Black Tea grants 15s of [[/speed.png|Speed]]Speed I and 4 minutes of [[/caffeine.png|Caffeine]]Caffeine!
@@ -15,7 +15,7 @@ Alternatively, you may put those on a [[/campfire.png|Campfire]] Campfire for 20
 Repeating the process gives you [[/oolong_tea_leaf.png|Oolong Tea Leaf]] Oolong Leaves, and finally [[/black_tea_leaf.png|Black Tea Leaf]] Black Tea Leaves, which make their respective tea flavors.
 ###
 The mod also adds 2 Herbal Teas, which are caffeine-free:
-* [[/bamboo_tea.png|Bamboo Tea]]Bamboo Tea grants 10s of [[/resistance.png|Resistance]]Resistance I when drunk.
+* [[/bamboo_tea.png|Bamboo Tea]]Bamboo Tea grants 20s of [[/resistance.png|Resistance]]Resistance I when drunk.
 * [[/rose_tea.png|Rose Tea]]Rose Tea grants 1 minute of [[/zen.png|Zen]][Zen](https://github.com/a-soulspark/TeaKettle/wiki/Caffeine-and-Zen)
 ###
 
