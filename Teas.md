@@ -1,8 +1,8 @@
-Currently, there are 6 different types of tea you can make. Each give their own benefits, but the general idea is the same: put the ingredient in a cup and fill it up with hot water. For more information, visit [Kettles and Cups](https://github.com/a-soulspark/Kettle/wiki/Kettles-and-Cups).
+Currently, there are 6 different types of tea you can make. Each give their own benefits, but the general idea is the same: put the ingredient in a cup and fill it up with hot water. For more information, visit [Kettles and Cups](https://github.com/a-soulspark/TeaKettle/wiki/Kettles-and-Cups).
 
 [[/teas_screenshot.png|Teas]]
 
-The mod adds 4 True Teas, which grant varying amounts of [Caffeine](https://github.com/a-soulspark/Kettle/wiki/Caffeine-and-Zen):
+The mod adds 4 True Teas, which grant varying amounts of [Caffeine](https://github.com/a-soulspark/TeaKettle/wiki/Caffeine-and-Zen):
 * [[/green_tea.png|Green Tea]]Green Tea grants 8s of [[/regeneration.png|Regeneration]]Regeneration I and 45s of [[/caffeine.png|Caffeine]]Caffeine when drunk.
 * [[/white_tea.png|White Tea]]White Tea is the same as Green Tea but with far less [[/caffeine.png|Caffeine]]Caffeine.
 * [[/oolong_tea.png|Oolong Tea]]Oolong Tea grants 20s of [[/absorption.png|Absorption]]Absorption I and 90s of [[/caffeine.png|Caffeine]]Caffeine.
@@ -16,7 +16,7 @@ Repeating the process gives you [[/oolong_tea_leaf.png|Oolong Tea Leaf]] Oolong 
 ###
 The mod also adds 2 Herbal Teas, which are caffeine-free:
 * [[/bamboo_tea.png|Bamboo Tea]]Bamboo Tea grants 10s of [[/resistance.png|Resistance]]Resistance I when drunk.
-* [[/rose_tea.png|Rose Tea]]Rose Tea grants 1 minute of [[/zen.png|Zen]][Zen](https://github.com/a-soulspark/Kettle/wiki/Caffeine-and-Zen)
+* [[/rose_tea.png|Rose Tea]]Rose Tea grants 1 minute of [[/zen.png|Zen]][Zen](https://github.com/a-soulspark/TeaKettle/wiki/Caffeine-and-Zen)
 ###
 
 Bamboo Tea is made with [[/bamboo_leaf.png|Bamboo Leaf]] Bamboo Leaves, crafted with a [[/bamboo.png|Bamboo]] Bamboo and [[/shears.png|Shears]] Shears.<br>
