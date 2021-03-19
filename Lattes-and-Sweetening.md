@@ -18,3 +18,6 @@ For a mild sweetening, you can use [[sugar.png|Sugar]]Sugar, enhancing the prima
 For a stronger sweet flavor, go with [[honey_bottle.png|Honey Bottle]]Honey, enhancing the primary effect of the tea by 2.5x!
 
 > When using Honey Bottles to sweeten your tea, only half of it will be used, giving you a [[half_honey_bottle.png|Half-Empty Honey Bottle]]Half-Empty Honey Bottle for you to use again!
+
+[[sweetening_screenshot.png|Sweeting Screenshot]]
+#### The sweeter a cup of tea is, the stronger are the particles it produces!
