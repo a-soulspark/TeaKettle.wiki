@@ -9,7 +9,7 @@ Lattes have stronger effects than teas, but also remove any effects you might ha
 ###
 Any Tea or Latte can also be sweetened, enhancing their effect durations (and taste, subjectively)
 
-> Sweetened tea doesn't affect your [[caffeine.png|Caffeine]]Caffeine intakes.
+> Sweetened tea doesn't affect your [[caffeine.png|Caffeine]]Caffeine intake.
 
 For a mild sweetening, you can use [[sugar.png|Sugar]]Sugar, enhancing the primary effect of the tea by 1.5x.
 For a stronger sweet flavor, go with [[honey_bottle.png|Honey]]Honey, enhancing the primary effect of the tea by 2.5x!
