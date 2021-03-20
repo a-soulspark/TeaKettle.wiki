@@ -1,6 +1,6 @@
 Currently, there are 6 different types of tea you can make. Each give their own benefits, but the general idea is the same: put the ingredient in a cup and fill it up with hot water. For more information, visit [Kettles and Cups](https://github.com/a-soulspark/TeaKettle/wiki/Kettles-and-Cups).
 
-All teas can be [sweetened](https://github.com/a-soulspark/TeaKettle/wiki/Lattes-and-Sweetening), in order to enhance their duration.
+All teas can be [sweetened](https://github.com/a-soulspark/TeaKettle/wiki/Lattes-and-Sweetening#-sweetening), in order to enhance their duration.
 
 > Any tea or latte can be picked up by right-clicking it with an empty hand or while sneaking.
 
