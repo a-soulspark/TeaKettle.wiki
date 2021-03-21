@@ -23,7 +23,7 @@ True Teas can be mixed with Milk to brew [[/teas/black_latte.png|Black Latte]][L
 ###
 The mod also adds 2 Herbal Teas, which are caffeine-free:
 * [[/teas/bamboo_tea.png|Bamboo Tea]]Bamboo Tea grants 12s of [[/resistance.png|Resistance]]Resistance I when drunk.
-* [[/teas/rose_tea.png|Rose Tea]]Rose Tea grants 1 minute of [[/zen.png|Zen]][Zen](https://github.com/a-soulspark/TeaKettle/wiki/Caffeine-and-Zen).
+* [[/teas/rose_tea.png|Rose Tea]]Rose Tea grants 30s of [[/zen.png|Zen]][Zen](https://github.com/a-soulspark/TeaKettle/wiki/Caffeine-and-Zen).
 ###
 
 Bamboo Tea is made with [[/bamboo_leaf.png|Bamboo Leaf]] Bamboo Leaves, crafted with a [[/bamboo.png|Bamboo]] Bamboo and [[/shears.png|Shears]] Shears.<br>
