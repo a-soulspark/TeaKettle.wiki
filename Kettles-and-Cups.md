@@ -10,6 +10,8 @@ You can now use the Kettle on a Cup.
 
 > The Kettle can be picked up by breaking it or right-clicking it with an empty hand or while sneaking.
 
+> If you have [Simply Tea](https://www.curseforge.com/minecraft/mc-mods/simply-tea) installed, you may also use a [[/teapot.png|Teapot]] Teapot from the mod instead of a Kettle
+
 ## [[frothing_kettle.png|Frothing Kettle]] Frothing Kettle
 If you use a Kettle on a cow, you can fill it up with milk.
 This Milkful Kettle can then be heated up just like boiling water to get a Frothing Kettle, used in [Lattes](https://github.com/a-soulspark/TeaKettle/wiki/Lattes-and-Sweetening)!
