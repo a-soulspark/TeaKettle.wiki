@@ -28,3 +28,5 @@ The mod also adds 2 Herbal Teas, which are caffeine-free:
 
 Bamboo Tea is made with [[/bamboo_leaf.png|Bamboo Leaf]] Bamboo Leaves, crafted with a [[/bamboo.png|Bamboo]] Bamboo and [[/shears.png|Shears]] Shears.<br>
 Rose Tea is made with [[/rose_petal.png|Rose Petal]] Rose Petals, crafted with a [[/rose_bush_top.png|Rose Bush]] Rose Bush and [[/shears.png|Shears]] Shears.
+
+> If you have [Simply Tea](https://www.curseforge.com/minecraft/mc-mods/simply-tea) installed, you can brew any tea from the mod by placing its ingredients into a cup and using the Kettle/Teapot on it
