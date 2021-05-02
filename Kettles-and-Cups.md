@@ -1,8 +1,12 @@
 There are two main items used in the preparation of tea.
 
 ## [[/kettle.png]] Kettle
-The Kettle must be used to heat water up. It can be filled up with bottles, or with water in your world.
+The Kettle must be used to heat water up. It can be filled up with bottles, or with water in your world.<br>
+Many mods' alternative water sources are already supported, such as Cooking for Blockheads' Sink, but if you find any that isn't, consider posting an [Issue](https://github.com/a-soulspark/TeaKettle/issues).
+
 To boil to water, you must place the Kettle on a  [[/magma_block.png|Magma Block]] Magma Block, a [[/campfire.png|Campfire]] Campfire or any [[/furnace_front_on.png|Furnace]][[/smoker_front_on.png|Smoker]][[/blast_furnace_front_on.png|Blast Furnace]] Furnace that is currently burning.
+
+> Alternatively, a Cooking for Blockheads' Stove may be used as a heat source
 
 [[/kettle_screenshot.png|Kettle screenshot]]
 Once a substantial amount of steam is coming out, and a bubbly sound is heard, it's ready!
