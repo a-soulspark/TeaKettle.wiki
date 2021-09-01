@@ -15,10 +15,10 @@ These recipes are triggered by placing all the `ingredients` into an empty cup a
   "ingredients": [{ "item": "tea_kettle:bamboo_leaf" }],
   "result": "tea_kettle:bamboo_tea"
 }
+```
 
 This recipe takes one ingredient, `tea_kettle:bamboo_leaf`, and uses the tag `tea_kettle:boiling_kettles` as the catalyst, which includes both Tea Kettle's kettles and Simply Tea's teapots with hot water by default.<br>
 The output of the recipe, `tea_kettle:bamboo_tea`, is a BlockItem which can be used to place down Bamboo Tea cups. That's what the mod uses to find what block to replace the cup with when the catalyst is used on it.
-```
 
 #### Example: Black latte (quick) recipe
 ```json
